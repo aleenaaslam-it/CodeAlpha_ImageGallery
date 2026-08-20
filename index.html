@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Aleena's Creative Image Gallery - CodeAlpha Internship Task 1">
+
+    <title>Aleena's Creative Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            <span>Aleena's</span> Gallery
+        </a>
+
+        <div class="nav-badge">
+            CODEALPHA · TASK 1
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            VISUAL STORIES
+        </span>
+
+        <h1>
+            Creative
+            <em>Image Gallery</em>
+        </h1>
+
+        <p>
+            A curated collection of nature, travel, food and
+            architecture captured through beautiful visuals.
+        </p>
+
+        <a href="#gallery-section" class="explore-btn">
+            Explore Gallery
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROFILE ================= -->
+
+<section class="profile-section">
+
+    <div class="profile-card">
+
+        <div class="profile-image">
+
+            <!-- Replace this URL with your own photo later -->
+           <img src="aleena.jpg"
+     alt="Aleena Aslam profile photo">
+            >
+
+        </div>
+
+        <div class="profile-info">
+
+            <span class="profile-label">
+                CREATOR
+            </span>
+
+            <h2>
+                Aleena Aslam
+            </h2>
+
+            <p class="profile-role">
+                BS IT Student · Frontend Developer
+            </p>
+
+            <p>
+                Welcome to my creative gallery. This project
+                showcases my frontend development skills using
+                HTML, CSS and JavaScript.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+
+<main class="gallery-section" id="gallery-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span>
+                MY COLLECTION
+            </span>
+
+            <h2>
+                Explore the Gallery
+            </h2>
+
+        </div>
+
+
+        <!-- SEARCH -->
+
+        <div class="search-wrapper">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search images... e.g. nature, travel, food"
+                autocomplete="off"
+            >
+
+            <button
+                id="clearSearch"
+                class="clear-search"
+                aria-label="Clear search">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- FILTERS -->
+
+        <div class="filters" id="filters">
+
+            <button
+                class="filter-btn active"
+                data-filter="all">
+                All
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="nature">
+                Nature
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="travel">
+                Travel
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="food">
+                Food
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="architecture">
+                Architecture
+            </button>
+
+        </div>
+
+
+        <!-- RESULT COUNT -->
+
+        <div class="gallery-top">
+
+            <p id="resultCount">
+                Showing 20 images
+            </p>
+
+        </div>
+
+
+        <!-- GALLERY GRID -->
+
+        <div class="gallery-grid" id="gallery">
+
+
+            <!-- 1 -->
+
+            <article class="gallery-item"
+                     data-category="nature"
+                     data-title="Mountain Landscape">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=85"
+                        alt="Mountain landscape"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+
+                        <span>Nature</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+
+                        <i class="fa-regular fa-heart"></i>
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 2 -->
+
+            <article class="gallery-item"
+                     data-category="travel"
+                     data-title="Tropical Beach">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Tropical beach"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Travel</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 3 -->
+
+            <article class="gallery-item"
+                     data-category="food"
+                     data-title="Fresh Healthy Food">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=1000&q=85"
+                        alt="Fresh healthy food"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Food</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 4 -->
+
+            <article class="gallery-item"
+                     data-category="architecture"
+                     data-title="Modern Architecture">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=85"
+                        alt="Modern architecture"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Architecture</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 5 -->
+
+            <article class="gallery-item"
+                     data-category="nature"
+                     data-title="Green Forest">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Green forest"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Nature</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 6 -->
+
+            <article class="gallery-item"
+                     data-category="travel"
+                     data-title="Mountain Lake">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1000&q=85"
+                        alt="Mountain lake"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Travel</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 7 -->
+
+            <article class="gallery-item"
+                     data-category="food"
+                     data-title="Colorful Salad">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1000&q=85"
+                        alt="Colorful salad"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Food</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 8 -->
+
+            <article class="gallery-item"
+                     data-category="architecture"
+                     data-title="City Building">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1000&q=85"
+                        alt="City architecture"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Architecture</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 9 -->
+
+            <article class="gallery-item"
+                     data-category="nature"
+                     data-title="Mountain Nature">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Mountain nature"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Nature</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 10 -->
+
+            <article class="gallery-item"
+                     data-category="travel"
+                     data-title="Scenic Destination">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1000&q=85"
+                        alt="Scenic travel destination"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Travel</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 11 -->
+
+            <article class="gallery-item"
+                     data-category="food"
+                     data-title="Restaurant Food">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=85"
+                        alt="Restaurant food"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Food</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 12 -->
+
+            <article class="gallery-item"
+                     data-category="architecture"
+                     data-title="Modern Interior">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+                        alt="Modern interior"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Architecture</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 13 -->
+
+            <article class="gallery-item"
+                     data-category="nature"
+                     data-title="Waterfall">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1000&q=85"
+                        alt="Beautiful waterfall"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Nature</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 14 -->
+
+            <article class="gallery-item"
+                     data-category="travel"
+                     data-title="Desert Travel">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85"
+                        alt="Desert travel"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Travel</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 15 -->
+
+            <article class="gallery-item"
+                     data-category="food"
+                     data-title="Pasta Dish">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=1000&q=85"
+                        alt="Pasta dish"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Food</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 16 -->
+
+            <article class="gallery-item"
+                     data-category="architecture"
+                     data-title="Historic Building">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1000&q=85"
+                        alt="Historic city building"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Architecture</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 17 -->
+
+            <article class="gallery-item"
+                     data-category="nature"
+                     data-title="Ocean View">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=85"
+                        alt="Ocean nature view"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Nature</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 18 -->
+
+            <article class="gallery-item"
+                     data-category="travel"
+                     data-title="Travel Road">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1000&q=85"
+                        alt="Mountain travel road"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Travel</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 19 -->
+
+            <article class="gallery-item"
+                     data-category="food"
+                     data-title="Breakfast">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=1000&q=85"
+                        alt="Breakfast meal"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Food</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- 20 -->
+
+            <article class="gallery-item"
+                     data-category="architecture"
+                     data-title="Glass Building">
+
+                <div class="image-wrapper">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1000&q=85"
+                        alt="Modern glass building"
+                        loading="lazy"
+                    >
+
+                    <div class="image-overlay">
+                        <span>Architecture</span>
+
+                        <button class="view-btn"
+                                aria-label="View image">
+                            <i class="fa-solid fa-expand"></i>
+                        </button>
+                    </div>
+
+                    <button class="favorite-btn"
+                            aria-label="Favorite image">
+                        <i class="fa-regular fa-heart"></i>
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <!-- NO RESULTS -->
+
+        <div class="no-results" id="noResults">
+
+            <i class="fa-regular fa-face-frown"></i>
+
+            <h3>
+                No images found
+            </h3>
+
+            <p>
+                Try another search or category.
+            </p>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<!-- ================= LIGHTBOX ================= -->
+
+<div class="lightbox"
+     id="lightbox"
+     aria-hidden="true">
+
+    <button class="lightbox-close"
+            id="closeBtn"
+            aria-label="Close">
+
+        <i class="fa-solid fa-xmark"></i>
+
+    </button>
+
+
+    <button class="lightbox-arrow prev"
+            id="prevBtn"
+            aria-label="Previous image">
+
+        <i class="fa-solid fa-chevron-left"></i>
+
+    </button>
+
+
+    <div class="lightbox-content">
+
+        <img
+            id="lightboxImage"
+            src=""
+            alt="Gallery preview"
+        >
+
+        <div class="lightbox-info">
+
+            <div>
+
+                <span id="lightboxCategory">
+                    Nature
+                </span>
+
+                <h3 id="lightboxTitle">
+                    Image
+                </h3>
+
+            </div>
+
+            <p>
+
+                <span id="currentNumber">1</span>
+                /
+                <span id="totalNumber">20</span>
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <button class="lightbox-arrow next"
+            id="nextBtn"
+            aria-label="Next image">
+
+        <i class="fa-solid fa-chevron-right"></i>
+
+    </button>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h3>
+        Aleena's Creative Gallery
+    </h3>
+
+    <p>
+        Frontend Development Internship · CodeAlpha
+    </p>
+
+    <span>
+        HTML · CSS · JavaScript
+    </span>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
